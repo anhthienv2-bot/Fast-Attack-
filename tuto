@@ -1,0 +1,2 @@
+wait("1")
+loadstring(game:HttpGet('https://raw.githubusercontent.com/anhthienv2-bot/FastAttack/main/tuto'))()
